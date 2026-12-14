@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap");
+
+:root {
+  /* Brand palette */
+  --tamr-brown: #542c22;
+  --caramel: #c77a32;
+  --leaf: #82966b;
+  --oat: #f4e9d8;
+  --honey: #e8b957;
+  --charcoal: #342f2b;
+
+  /* Semantic (light) */
+  --bg: var(--oat);
+  --surface: #ffffff;
+  --text: var(--tamr-brown);
+  --muted: #7b6a60;
+  --accent: var(--caramel);
+  --font: "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  --bg: #2a2320;
+  --surface: #3a302b;
+  --text: var(--oat);
+  --muted: #b9a999;
+  --accent: var(--honey);
+}
